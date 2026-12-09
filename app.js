@@ -44,7 +44,7 @@ const ATELIERS = [
     accroche: "Saurez-vous trouver la sortie ?",
     description: "Concevoir un escape game que le public pourra jouer pendant le Digital Event. En équipe, vous imaginerez l'histoire, construirez les énigmes, les décors et les ambiances, puis testerez et ajusterez l'ensemble pour une expérience immersive et bien rythmée.",
     logiciels: "Figma, Illustrator, Photoshop", competences: "Game design, écriture d'énigmes, scénographie" },
-  { id: 7, nom: "Storytelling graphique", encadrant: "Mathieu Surrel", places: 20, couleur: "c-ocre",
+  { id: 7, nom: "Expédition graphique", encadrant: "Mathieu Surrel", places: 20, couleur: "c-ocre",
     accroche: "Donnez une identité forte à l'événement",
     description: "Piloter la direction artistique d'une expérience à 360°, du storyboard à la production de tous les assets. En équipe, vous définirez l'orientation créative, créerez les supports nécessaires et déploierez des micro-expériences pour assurer l'immersion dans votre histoire, entre narration, creative coding, print, interface, illustration et sound design.",
     logiciels: "Illustrator, Photoshop, InDesign, Figma", competences: "Direction artistique, identité graphique, déclinaisons" },
